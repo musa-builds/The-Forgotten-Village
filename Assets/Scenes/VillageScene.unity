@@ -4788,7 +4788,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   audioSource: {fileID: 1930524711}
-  doorOpenSound: {fileID: 8300000, guid: ee082e4fe38a8794199f619f6c5145f0, type: 3}
+  doorOpenSound: {fileID: 8300000, guid: 3624f6c80d34c6645907ec4208585fc0, type: 3}
   doorCloseSound: {fileID: 8300000, guid: 2a1bb4bc2519ed249a9fbf150ba1da9b, type: 3}
   memoryActivationSound: {fileID: 8300000, guid: 8b64820fe61de0d4b861f20138f56e01, type: 3}
   puzzleOpenSound: {fileID: 8300000, guid: 9d959fe50d10aad4297c942b9d01443e, type: 3}

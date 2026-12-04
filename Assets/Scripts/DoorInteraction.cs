@@ -56,11 +56,29 @@ public class DoorInteraction : MonoBehaviour
             if (!isOpen)
             {
                 doorAnimator.Play("DoorOpen", 0, 0f);
+
+                // Play door opening sound
+                if (GameAudioManager.Instance != null)
+                {
+                    GameAudioManager.Instance.PlaySound(
+                        GameAudioManager.Instance.doorOpenSound
+                    );
+                }
+
                 isOpen = true;
             }
             else
             {
                 doorAnimator.Play("DoorClose", 0, 0f);
+
+                // Play door closing sound
+                if (GameAudioManager.Instance != null)
+                {
+                    GameAudioManager.Instance.PlaySound(
+                        GameAudioManager.Instance.doorCloseSound
+                    );
+                }
+
                 isOpen = false;
             }
 
